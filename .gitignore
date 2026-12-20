@@ -1,0 +1,12 @@
+Thumbs.db
+.DS_Store
+*.tmp
+*.bak
+*.swp
+.idea/
+.vscode/
+node_modules/
+npm-debug.log*
+.yarn/
+.pnpm-store/
+coverage/

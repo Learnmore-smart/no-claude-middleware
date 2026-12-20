@@ -1,0 +1,30 @@
+{
+  "name": "no-claude-middleware",
+  "version": "1.0.0",
+  "description": "Zero-dependency L7 HTTP & edge middleware blocking Anthropic crawlers, agents, Claude Code, and Anthropic network ranges.",
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./express": "./src/adapters/express.js",
+    "./nextjs": "./src/adapters/nextjs.js",
+    "./worker": "./src/adapters/worker.js",
+    "./hono": "./src/adapters/worker.js",
+    "./node": "./src/adapters/node.js",
+    "./fastify": "./src/adapters/fastify.js",
+    "./types": "./types/index.d.ts"
+  },
+  "types": "./types/index.d.ts",
+  "scripts": {
+    "test": "node --test"
+  },
+  "files": [
+    "src",
+    "types",
+    "LICENSE",
+    "README.md"
+  ]
+}
